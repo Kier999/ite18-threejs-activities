@@ -1,0 +1,17 @@
+{
+  "name": "ite18-activity-3-2",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "8.4.6"
+  },
+  "dependencies": {
+    "lil-gui": "0.17.0",
+    "three": "0.148.0"
+  }
+}
