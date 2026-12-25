@@ -1,0 +1,2 @@
+import EventEmitter from './EventEmitter.js'
+export default class Time extends EventEmitter { constructor(){super();this.start=this.current=performance.now();this.elapsed=0;this.delta=16;this.tick=now=>{this.delta=now-this.current;this.current=now;this.elapsed=now-this.start;this.trigger('tick');if(!this.stopped)this.frame=requestAnimationFrame(this.tick)};this.frame=requestAnimationFrame(this.tick)} destroy(){this.stopped=true;cancelAnimationFrame(this.frame);this.off('tick')} }

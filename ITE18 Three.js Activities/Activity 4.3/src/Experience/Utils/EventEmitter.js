@@ -1,0 +1,1 @@
+export default class EventEmitter { constructor(){this.callbacks=new Map()} on(name,fn){if(!this.callbacks.has(name))this.callbacks.set(name,new Set());this.callbacks.get(name).add(fn);return this} off(name){this.callbacks.delete(name);return this} trigger(name,args=[]){for(const fn of this.callbacks.get(name)||[])fn(...args);return this} }

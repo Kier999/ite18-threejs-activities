@@ -1,0 +1,2 @@
+import GUI from 'lil-gui'
+export default class Debug {constructor(){this.active=location.hash==='#debug';if(this.active)this.ui=new GUI()} destroy(){this.ui?.destroy()} }

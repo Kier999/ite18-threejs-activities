@@ -1,0 +1,2 @@
+import * as THREE from 'three'
+export default class Floor {constructor(e){const items=e.resources.items;const color=items.grassColorTexture,normal=items.grassNormalTexture;color.encoding=THREE.sRGBEncoding;for(const t of [color,normal]){t.repeat.set(1.5,1.5);t.wrapS=t.wrapT=THREE.RepeatWrapping}this.mesh=new THREE.Mesh(new THREE.CircleGeometry(5,64),new THREE.MeshStandardMaterial({map:color,normalMap:normal}));this.mesh.rotation.x=-Math.PI/2;this.mesh.receiveShadow=true;e.scene.add(this.mesh)} }
